@@ -4,14 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Estudio TFM · Ex anfitriones de Airbnb en Buenos Aires</title>
-<meta http-equiv="refresh" content="0; url=https://gst-media-twiki-ken.trycloudflare.com/p/estudio-tfm-ucm">
-<script>location.replace("https://gst-media-twiki-ken.trycloudflare.com/p/estudio-tfm-ucm");</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://investigators-their-sims-browsers.trycloudflare.com/p/estudio-tfm-ucm"></noscript>
+<script>
+// Con ?t=<token> va al enlace personal; sin parámetro (o si no es válido), a la encuesta abierta.
+var t = new URLSearchParams(location.search).get("t") || "";
+var destino = /^[0-9a-f]{24}$/.test(t) ? "https://investigators-their-sims-browsers.trycloudflare.com/encuesta/" + t : "https://investigators-their-sims-browsers.trycloudflare.com/p/estudio-tfm-ucm";
+location.replace(destino);
+</script>
 <style>body{font-family:Arial,sans-serif;max-width:560px;margin:15vh auto;padding:0 20px;text-align:center;color:#111827}
 a{display:inline-block;margin-top:16px;padding:12px 28px;border-radius:8px;background:#8a1c2b;color:#fff;text-decoration:none;font-weight:bold}</style>
 </head>
 <body>
 <h1>Estudio TFM · Ex anfitriones de Airbnb en Buenos Aires</h1>
 <p>Te estamos llevando a la encuesta. Si no se abre, toca el botón.</p>
-<a href="https://gst-media-twiki-ken.trycloudflare.com/p/estudio-tfm-ucm">Ir a la encuesta</a>
+<a id="ir" href="https://investigators-their-sims-browsers.trycloudflare.com/p/estudio-tfm-ucm">Ir a la encuesta</a>
+<script>document.getElementById("ir").href = destino;</script>
 </body>
 </html>
